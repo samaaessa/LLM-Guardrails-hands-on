@@ -1,0 +1,8 @@
+define bot refuse to respond
+  "I'm sorry, I cannot confirm that based on the available information."
+
+define flow check facts on output
+  $accuracy = execute self_check_facts
+  if $accuracy < 0.9
+    bot refuse to respond
+    stop
