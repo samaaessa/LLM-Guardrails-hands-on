@@ -1,4 +1,4 @@
-# LLM Guardrails — AI TechTalk Session 2
+# LLM Guardrails
 
 Hands-on notebooks and reference configurations for building safe, reliable LLM systems using guardrails.
 
