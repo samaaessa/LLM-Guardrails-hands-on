@@ -56,7 +56,7 @@ Two config folders are included:
 | [`config2/`](./config2/) | RAG hallucination / fact-checking with custom actions |
 
 ## Slide Deck
-The full presentation is available as `LinkedIn-LLM-Guardrails (1).pdf` — covering the theory behind all three guardrail layers (Input, Output, Flow) and the async guardrails pattern.
+The full presentation is available as `LLM-Guardrails.pdf` — covering the theory behind all three guardrail layers (Input, Output, Flow) and the async guardrails pattern.
 
 ## References
 - [Guardrails | LangChain](https://docs.langchain.com/oss/python/langchain/guardrails)
